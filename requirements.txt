@@ -1,0 +1,8 @@
+pandas
+numpy
+statsmodels
+yfinance
+pytest
+pytest-mock
+pybind11
+matplotlib

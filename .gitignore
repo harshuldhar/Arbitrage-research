@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# C++ Build outputs
+build/
+dist/
+*.egg-info/
+*.obj
+*.lib
+*.exp
+_statarb_cpp*.pyd
+_statarb_cpp*.so
+_statarb_cpp*.dylib
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Testing caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local results
+backtest_results.png
